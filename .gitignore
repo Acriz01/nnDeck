@@ -1,0 +1,12 @@
+# created while running
+userdata/
+workspace/
+__pycache__/
+.pytest_cache/
+# only in the release zip
+/nnDeck.exe
+/bin/uv.exe
+*.pdb
+# local archive of versions
+/nnDeck*歷史版本/
+*.zip

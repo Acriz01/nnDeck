@@ -1,0 +1,12 @@
+{
+  "id": "shape_report",
+  "api": 1,
+  "version": "1.0",
+  "author": "nnDeck",
+  "name": {"en": "Roundness and text report", "zh-Hant": "圓度與文字報告", "zh-Hans": "圆度与文字报告"},
+  "description": {
+    "en": "Adds how round each lesion is (1 = a perfect ball) and writes a short text report for every case.",
+    "zh-Hant": "加入每個病灶的圓度（1 代表正圓球），並為每一例寫一份簡短的文字報告。",
+    "zh-Hans": "加入每个病灶的圆度（1 代表正圆球），并为每一例写一份简短的文字报告。"
+  }
+}
